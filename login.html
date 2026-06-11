@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - Netflix</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar" style="background: transparent;">
+        <div class="navbar-left">
+            <div class="logo"><a href="index.html">NETFLIX</a></div>
+        </div>
+    </nav>
+
+    <div class="login-page">
+        <div class="login-box">
+            <h1>Sign In</h1>
+            <form id="login-form">
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Email address" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="login-btn">Sign In</button>
+                <div class="login-help">
+                    <label><input type="checkbox"> Remember me</label>
+                    <a href="#">Need help?</a>
+                </div>
+            </form>
+            <p class="login-signup">New to Netflix? <a href="#">Sign up now</a>.</p>
+        </div>
+    </div>
+
+    <script src="db.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
